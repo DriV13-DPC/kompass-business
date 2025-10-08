@@ -1,0 +1,14 @@
+## Sécurité répertoire et fichier htaccess
+Options All -Indexes
+
+<Files .htaccess>
+	order allow,deny
+	deny from all
+</Files>
+
+
+## passwd
+AuthName "Page d'administration protégée, veuillez vous identifier"
+AuthType Basic
+AuthUserFile "C:\xampp\htdocs\dpcg-kbs\kompass-business\.htpasswd"
+Require valid-user

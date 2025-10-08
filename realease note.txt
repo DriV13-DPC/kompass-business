@@ -1,0 +1,40 @@
+### V2.3 ###
+- Correction des bug lié au calcul de TVA dans Facturation, Devis, PEC, Echéancier (interfae, pdf, et mail).
+- Ajout de l'instance KOMPASS-BUSINESS
+- Factoring du logo DEPANNPC pour les pdf des instances
+
+### V2.2 ###
+- Correction bug multiple
+- Intégration d'un système d'instance de Kompass pour multiple site
+- Ajout de l'instance KOMPASS SAINT-PIERRE
+
+### V2.1.1 ###
+- Liste d'articles de prise en charge différencié de la liste d'articles de la restitution (A FAIRE !)
+
+- Changement de client depuis les pages PEC/prise/restitution/facture (A FAIRE !)
+- Modification du client depuis les pages PEC/prise/restitution/facture (A FAIRE !)
+- ID de facture placé à 7000 pour la continuité des numéros factures précédent la mise en production.
+- Module de gestion des modes de paiements
+	
+- PDF de prise en charge : 
+	- Echange de position entre les articles et les symptomes
+	- L'état de la garantie ne s'affiche que si le choix est oui
+	- Modification du titre de la liste d'articles (Travaux effectués -> Travaux prévus)
+ 	- Redimension du logo et informations sur l'entreprise en tête de pages
+	- Changement de police des notes aux clients (10 ->9) ainsi que le montant des frais
+
+- PDF de facture : 
+	- L'état de la garantie ne s'affiche que si le choix est oui
+	- Ajout du solde dûe en dessous du Total TTC 
+	- Ajout d'un récapitulatif des montants payées associées aux méthodes de paiements + 
+
+- Module de facturation indépendant de prises en charge: dois prendre en compte le client, liste d'articles et commentaire pour la facture .
+	- PDF de facture indé.
+- Module de devis indépendant de prise en charge: dois prendre en compte le client, liste d'articles, commentaires de devis et accompte.
+	- PDF de devis indé.
+- Page d'entrée d'article : fenêtre avec des champs axées sur les factures des fournisseurs, pour une éventuelle mise a jours des prix d'achat - prix de ventes
+
+### V2.1.0 ###
+- PDF de prise en charge : Changement de template pour prendre en charge les listes d'articles et tarifs,commentaires et du devis.
+- PDF de facturation (nom précedent = pdf de restitution) : Changement de template pour prendre en charge les listes d'articles
+...
